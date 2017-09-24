@@ -1,5 +1,3 @@
-# Build Process
-
 Primeiro clone o repositório principal do desenvolvimento.
 
 ``` bash
